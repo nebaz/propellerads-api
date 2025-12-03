@@ -1,0 +1,20 @@
+{
+  "name": "propellerads-api",
+  "version": "1.0.0",
+  "main": "PropellerAdsApi.js",
+  "description": "PropellerAds API integration",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nebaz/propellerads-api"
+  },
+  "homepage": "https://github.com/nebaz/propellerads-api",
+  "author": "Nebaz <nebaz@ya.ru>",
+  "license": "MIT",
+  "keywords": [
+    "propellerads",
+    "propeller ads"
+  ],
+  "dependencies": {
+    "node-fetch": "~2.6.9"
+  }
+}
