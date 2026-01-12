@@ -127,7 +127,7 @@ class PropellerApi {
     if (result.message) {
       return {ok: true, result: result.message, errorMessage: result.errors};
     }
-    return {ok: true, result};
+    return {ok: !Boolean(result.errors), result};
   }
 
 }

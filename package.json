@@ -1,6 +1,6 @@
 {
   "name": "propellerads-api",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "main": "PropellerAdsApi.js",
   "description": "PropellerAds API integration",
   "repository": {
