@@ -1,5 +1,4 @@
-﻿const fetch = require('node-fetch');
-const REQUEST_URL = 'https://ssp-api.propellerads.com/v5/adv/';
+﻿const REQUEST_URL = 'https://ssp-api.propellerads.com/v5/adv/';
 
 class PropellerApi {
 
